@@ -1,0 +1,5 @@
+{
+  "name": "DocuView Pro",
+  "description": "A high-performance, client-side React web application for viewing PDF documents and managing office files securely within the browser.",
+  "requestFramePermissions": []
+}
